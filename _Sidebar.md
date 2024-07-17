@@ -1,2 +1,3 @@
 - [android plugin](https://github.com/foodiestudio/convention-plugins/wiki/android-plugins)
 - [rust desktop plugin](https://github.com/foodiestudio/convention-plugins/wiki/rust%E2%80%90desktop)
+- [lark sheet](https://github.com/foodiestudio/convention-plugins/wiki/lark%E2%80%90sheet)
