@@ -1,1 +1,2 @@
-- [convention-plugins](https://github.com/foodiestudio/convention-plugins/wiki/convention-plugins-usage)
+- [android plugin](https://github.com/foodiestudio/convention-plugins/wiki/convention-plugins-usage)
+- [rust desktop plugin](https://github.com/foodiestudio/convention-plugins/wiki/rust%E2%80%90desktop)
