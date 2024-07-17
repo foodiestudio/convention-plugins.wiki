@@ -1,0 +1,1 @@
+- [convention-plugins](https://github.com/foodiestudio/convention-plugins/wiki/convention-plugins-usage)
